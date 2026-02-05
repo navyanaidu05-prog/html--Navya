@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cours reg form</title>
+</head>
+<body>
+    <fieldset>
+    <legend> Person_details</legend>
+    <h1>cours reg form</h1>
+    <label for="name">first name</label>
+    <input type="text" name="name" id="name" required> <br>
+    <label for="phone">mobile number</label>
+    <input type="tel"> <br>
+    <label for="email">email</label>
+    <input type="email" name="email" id="email"> <br>
+    <label for="password">password</label>
+    <input type="password" name="password" id="password"> <br>
+    <label for="conform">conform password</label>
+    <input type="conform" name="conform password" id="conform paswword"><br>
+    <label for="dob">dob</label>
+    <input type="date" name="dob" id="dob"><br>
+    <label for="age">age</label>
+    <input type=number min="18" max="65" name="age" id="age"> <br>
+    <label for="gender">gender</label>
+    <input type="radio" name="gender" id="gender"> male
+    <input type="radio"  name="gender" id="gender"> female
+    <input type="radio" name="gender" id="gender"> others <br>
+    <label for="section">select country</label>
+    <select name="" id="">
+     <option value="">indian</option>
+     <option value="">usa</option>
+     <option value="">canada</option>
+     </select> <br>
+     <label for="upload">upload file</label>
+     <input type="file" name="upload" id="upload"><br>
+     <input type="reset">
+     </fieldset>
+     <fieldset>
+        <legend>Education_Details</legend>
+        <label>Department</label><br><br>
+        <input type="radio" id="cs"name="dept">
+        <label for="cs">Computer Science</label>
+        <input type="radio" id="ec"name="dept">
+         <label for="ec">Electrical and Communication</label>
+         <input type="radio" id="mech"name="dept">
+         <label for="mech">Mechanical</label>
+         <input type="radio" id="civil"name="dept">
+         <label for="civil">civil</label><br><br>
+         <label >Year of graduation</label>
+         <input type="yog"><br><br>
+         <datalist id="yog">
+            <option>2023</option>
+            <option>2024</option>
+            <option>2025</option>
+            <option>2026</option>
+            <option>2027</option>
+        </datalist>
+        <label>Skills</label><br><br>
+        <input type="checkbox" id="java">
+        <label for="java">java</label><br>
+        <input type="checkbox" id="sql">
+        <label for="sql">sql</label><br>
+        <input type="checkbox"id="html">
+        <label for="html">html</label><br>
+        <input type="checkbox" id="css">
+        <label for="css"> css</label><br>
+        <fieldset>
+            <input type="submit">
+            </form>
+           </body>
+</html>
